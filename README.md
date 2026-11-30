@@ -1,5 +1,7 @@
 # IMDb PostgreSQL Practice
 
+[Engineering portfolio](https://github.com/Ighorreis97) · PostgreSQL · SQL · relational data exploration
+
 An introductory relational data analysis exercise using a course-provided IMDb database snapshot and PostgreSQL. Completed during IV1351 — Data Storage Paradigms at KTH Royal Institute of Technology.
 
 This project documents experience importing a substantial SQL dump, inspecting relational tables and querying entertainment metadata.
