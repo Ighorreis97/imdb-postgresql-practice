@@ -30,6 +30,10 @@ The actual course snapshot may require a particular role or permissions. Follow 
 
 ## Dataset scale
 
+![Approximate row counts across six imported IMDb tables](images/dataset-scale.svg)
+
+The chart shows approximate counts recorded during the original coursework, not a new database measurement. The six displayed counts sum to about 18.24 million rows after rounding.
+
 Previously recorded import counts indicate approximately 18.25 million records across six tables, including titles, ratings, names, principals, crew and alternative titles. These are counts from the course snapshot, not the current IMDb dataset. The complete schema and precise counts have not been independently rechecked for this repository.
 
 ## SQL skills practiced
